@@ -1,5 +1,20 @@
 [
   {
+    "id": 5245349,
+    "link": "https://dev.to/dainyjose/deep-linking-in-react-native-a-complete-guide-to-url-schemes-app-links-authentication-callbacks-3m1e",
+    "title": "Deep Linking in React Native: A Complete Guide to URL Schemes, App Links & Authentication Callbacks",
+    "description": "Deep linking is one of those mobile development concepts that looks simple initially but becomes...",
+    "time": "6 min read",
+    "topic": "reactnative",
+    "tags": [
+      "reactnative",
+      "android",
+      "ios",
+      "mobile"
+    ],
+    "publishedAt": "2026-12-12T06:24:17Z"
+  },
+  {
     "id": 4951931,
     "link": "https://dev.to/dainyjose/i-built-stackquill-my-journey-from-developer-to-product-builder-4bdh",
     "title": "I Built StackQuill: My Journey from Developer to Product Builder",
